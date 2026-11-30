@@ -1,0 +1,7 @@
+# 问号模式：宿主钩子按 preset `doubt` 认会话。
+- insert:
+    - id: dsh-doubt
+      name: dsh-doubt
+      config:
+        # 只认这个 preset 的会话
+        agentPreset: doubt

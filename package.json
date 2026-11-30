@@ -28,5 +28,14 @@
   },
   "engines": {
     "node": ">=22.16.0"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jj55582498-ship-it/dsh-doubt.git"
+  },
+  "homepage": "https://github.com/jj55582498-ship-it/dsh-doubt#readme",
+  "bugs": {
+    "url": "https://github.com/jj55582498-ship-it/dsh-doubt/issues"
+  },
+  "author": "jj55582498"
 }
